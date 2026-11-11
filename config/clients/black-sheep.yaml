@@ -1,0 +1,48 @@
+# Black Sheep's own videos. Filled from the brand designer skill (Nov 2026).
+
+name: Black Sheep
+handle: "@blacksheep.advert"
+
+language: English by default. Lebanese Arabic is fine for spoken reels.
+
+sells: Social media management, video and reels production, paid ads, branding and photography
+audience: Business owners in Lebanon with no agency and a weak social presence
+goal: messages
+voice: Short and sure. "Less noise. More impact." Promise visibility, identity and story. Never sales or numbers.
+
+cta:
+  text: "WhatsApp 76 153 264"
+  action: message
+  countable_by: WhatsApp messages
+
+facts:
+  - WhatsApp +961 76 153 264
+  - black.sheep.advrt@gmail.com
+  - Across all of Lebanon
+  - Content production
+
+confirm_before_using:
+  - Any price or package
+  - Any client result used as proof
+
+never_say:
+  - based in Beirut
+  - free reel
+  - free shoot
+  - more sales
+  - double your sales
+
+brand:
+  text_color: "#FFFFFF"
+  stroke_color: "#0A0A0A"
+  text_box: false
+  box_color: "#0A0A0A"
+  accent_color: "#E8B64C"       # gold, on the last line only
+  accent_text_color: "#0A0A0A"
+  font:                         # Inter Tight is not in CapCut's list
+  brand_font: Inter Tight 800-900, tight tracking
+  logo:                         # e.g. assets/logos/black-sheep-wordmark-white.png
+  logo_position: top_left
+  show_handle: true
+
+music:

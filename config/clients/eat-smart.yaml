@@ -1,0 +1,49 @@
+# Filled from the Eat Smart designer skill (Nov 2026). Check before the first run.
+
+name: Eat Smart by Cynthia
+handle: "@eatsmartbycynthia"
+
+language: Arabic, English or both, but one language per line. Arabic the way Cynthia speaks it.
+
+sells: Nutrition consultations with Cynthia El Dib
+audience: People who want to eat better without extreme diets
+goal: bookings
+voice: Warm, smart, simple. Useful advice first.
+
+cta:
+  # Assumed. Replace with her booking number or link when you have it.
+  text: "Book a consultation: DM @eatsmartbycynthia"
+  action: book
+  countable_by: Booking DMs
+
+facts:
+  - Cynthia hosts the radio program لقمة بذكاء on Radio Maria
+  - Radio Maria 90.3 / 105.1 FM
+
+confirm_before_using:
+  - Radio show day and time
+  - Any medical or nutrition claim Cynthia has not given herself
+  - Prices
+
+# Bookings come from trust, never from promised outcomes.
+never_say:
+  - kilos
+  - lose weight fast
+  - results
+  - cure
+  - detox
+
+brand:
+  text_color: "#2E7D4F"         # leaf-green
+  stroke_color: ""
+  text_box: true                # text sits on a soft white strip, never on a dark scrim
+  box_color: "#FFFFFF"
+  accent_color: "#FFFFFF"       # calm CTA: green words on white, never a loud button
+  accent_text_color: "#2E7D4F"
+  font: Montserrat
+  brand_font: Playfair Display bold italic for titles, Montserrat for labels, Tajawal for Arabic
+  logo:                         # e.g. assets/logos/eat-smart-logo-badge.png (always on white)
+  logo_position: top
+  show_handle: false
+
+music:

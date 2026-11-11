@@ -1,0 +1,52 @@
+# Filled from the House of Pizza designer skill (Nov 2026). Check before the first run.
+
+name: House of Pizza
+handle: "@houseofpizza.lb"
+
+# Assumed. Change this line if their audience reads Arabic better.
+language: English, with spoken Lebanese Arabic where it sounds natural. Menu names stay in English.
+
+sells: Pizza for delivery and take-away, including the Healthy Protein Pizza line
+audience: People near Dahr El Sawan ordering pizza at home
+goal: orders
+voice: Dark, calm and premium. Short lines. Brand line - "More Than Pizza, It's An Experience."
+
+cta:
+  text: "Order: houseofpizzalb.com · 81 386 932"
+  action: order
+  countable_by: Website orders and calls to 81 386 932
+
+facts:
+  - houseofpizzalb.com
+  - 81 386 932
+  - Dahr El Sawan
+  - Open daily 12 pm to 11 pm
+  - Half & half on any two flavors
+  - Sweet Potato Protein pizza - 47g protein, 670 kcal
+  - Brand line - More Than Pizza, It's An Experience.
+
+confirm_before_using:
+  - Prices
+  - Delivery areas and times
+  - Offers
+  - New items
+  - Changes to opening hours
+
+never_say:
+  - sold out
+  - best pizza in Lebanon
+
+brand:
+  text_color: "#F0E8DA"         # cream
+  stroke_color: "#1E2124"       # charcoal
+  text_box: false
+  box_color: "#1E2124"
+  accent_color: "#D42A2E"       # pizza-red, used once
+  accent_text_color: "#FFFFFF"
+  font: Barlow
+  brand_font: Marcellus for headlines, Barlow Condensed caps for labels
+  logo:                         # e.g. assets/logos/house-of-pizza-logo-transparent.png
+  logo_position: top
+  show_handle: true
+
+music:

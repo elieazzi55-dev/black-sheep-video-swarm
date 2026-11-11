@@ -1,0 +1,53 @@
+# Filled from the Pirate Catch designer skill (Nov 2026). Check before the first run.
+
+name: The Pirate Catch
+handle: "@thepiratecatch"
+
+language: English. Short and punchy, full stops, a little pirate and sea wordplay.
+
+sells: Steel buckets of saucy seafood, eaten with your hands
+audience: People who think seafood is a luxury. The goal is to make it feel everyday.
+goal: orders
+voice: >-
+  Short, punchy. Their own lines: "A whole bucket. All yours." "Not a meal. An experience."
+  "If it ain't messy, it ain't worth it." "Eat like a pirate. Leave no mercy."
+
+cta:
+  # The ordering details are not confirmed yet, so this is left for you to fill.
+  # Until you replace it, the review agent will stop every Pirate Catch edit.
+  text: "[CONFIRM: how to order - Toters, a phone number or The Backyard Hazmieh]"
+  action: order
+  countable_by: "[CONFIRM: Toters orders, calls or walk-ins]"
+
+facts:
+  - The Shrimp Bucket $15
+  - The Chicken Mongolian $15
+  - Veggie Bucket $12
+  - Each bucket is served with yellow rice and bread slices
+  - Delivery is offered
+
+confirm_before_using:
+  - Location - The Backyard Hazmieh
+  - Hours - noon to midnight
+  - Delivery on Toters
+  - Any new item or price
+
+never_say:
+  - fresh off the boat
+  - vegetarian
+  - no shellfish
+
+brand:
+  text_color: "#FFFFFF"         # white caps
+  stroke_color: "#1E76B6"       # thick pirate-blue outline
+  text_box: false               # Elie's rule: text sits on the image, no bands or panels
+  box_color: "#0E294E"
+  accent_color: "#B44A34"       # brick red tag
+  accent_text_color: "#FFFFFF"
+  font:                         # Archivo Black is not in CapCut's list
+  brand_font: Archivo Black, ALL CAPS, slightly tilted
+  logo:                         # e.g. assets/logos/pirate-catch-wordmark-white.png
+  logo_position: top
+  show_handle: true
+
+music:

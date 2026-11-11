@@ -1,0 +1,49 @@
+# Filled from the Apéro designer skill (Nov 2026). Check before the first run.
+
+name: Apéro
+handle: "@apero_uae"
+
+language: English
+
+sells: Charcuterie boards, grazing tables and custom spreads, delivered in Dubai and the UAE
+audience: People hosting at home or at work in Dubai
+goal: orders
+voice: Warm, abundant and a little loud. Written "apéro" in the wordmark and "Apéro" in sentences.
+
+cta:
+  text: "Order on WhatsApp: +971 50 793 0606"
+  action: order
+  countable_by: WhatsApp messages
+
+facts:
+  - WhatsApp +971 50 793 0606
+  - aperoboards.com
+  - Italian Halal Meat
+  - Board names and serving sizes as written on her menus
+
+confirm_before_using:
+  - Delivery time
+  - Prices (they change on the site)
+  - Offers
+  - Pre-order deadlines
+  - On-site setup for grazing tables
+  - Areas served
+
+never_say:
+  - wine
+  - alcohol
+
+brand:
+  text_color: "#FFFFFF"
+  stroke_color: "#2E2C2B"       # charcoal
+  text_box: false
+  box_color: "#2E2C2B"
+  accent_color: "#F0A620"       # honey
+  accent_text_color: "#2E2C2B"
+  font: BebasNeue
+  brand_font: Bebas Neue caps for headlines, Nunito for short friendly lines
+  logo:                         # e.g. assets/logos/apero-logo.png
+  logo_position: top_right
+  show_handle: true
+
+music:

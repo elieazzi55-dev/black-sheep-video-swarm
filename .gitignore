@@ -1,0 +1,16 @@
+# The API key
+.env
+
+# Everything the swarm produces, and its cache of stills and analysis
+output/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Windows and macOS clutter
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+# What the swarm needs. Install with: python -m pip install -r requirements.txt
+anthropic>=2.8,<3          # the Claude API
+pycapcut==0.0.4            # writes CapCut drafts. Pinned: the next version changes how tracks are added.
+pydantic>=2.7,<3
+PyYAML>=6.0
+pymediainfo>=6.1           # reads the length and size of each clip
+imageio-ffmpeg>=0.5        # brings its own ffmpeg, so nothing else has to be installed on Windows
+Pillow>=10.1               # draws the words on the preview
+arabic-reshaper>=3.0       # Arabic in the preview on computers where Pillow cannot shape it
+python-bidi>=0.4

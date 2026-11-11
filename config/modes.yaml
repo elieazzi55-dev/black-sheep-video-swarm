@@ -1,0 +1,89 @@
+# The format library.
+#
+# FORMATS are the shape of the video (a reel, a story).
+# MODES are what the video is for (sales, engagement, brand, news).
+#
+# To add a mode, copy one block under "modes", give it a new name and
+# rewrite the lines. The agents pick it up on the next run:
+#   python -m swarm make ... --mode your_new_mode
+#
+# Every mode still ends in a way to buy. That is Black Sheep's inside goal.
+# It is never written on screen as a promise.
+
+formats:
+
+  reel:
+    label: Reel / TikTok / Short
+    min_seconds: 12
+    max_seconds: 45
+    default_seconds: 24
+    hook_max_seconds: 3        # the hook should land inside this
+    hook_hard_max_seconds: 5   # the opening shot is never longer than this
+    cta_min_seconds: 2.5
+    shot_min_seconds: 0.8
+    shot_max_seconds: 4
+    hook_max_words: 7
+    label_max_words: 6
+    safe_top: 0.12             # share of the screen kept clear at the top (app buttons)
+    safe_bottom: 0.22          # and at the bottom (caption, username)
+
+  story:
+    label: Story (one clip)
+    min_seconds: 3
+    max_seconds: 10            # hard limit. A story is never longer than this.
+    default_seconds: 5
+    hook_max_seconds: 2
+    hook_hard_max_seconds: 10
+    cta_min_seconds: 2
+    shot_min_seconds: 3
+    shot_max_seconds: 10
+    hook_max_words: 5
+    label_max_words: 5
+    safe_top: 0.14
+    safe_bottom: 0.20
+
+modes:
+
+  sales:
+    label: Sales
+    goal: Orders, bookings or messages now.
+    use_when: There is a clear product, a price or offer, or a reason to buy this week.
+    hook: The desire or the problem the product answers, with the product on screen in the first second.
+    body: The product as the answer, then proof. Close-ups, the making, a real reaction, the price or offer when it is confirmed.
+    attention: The most satisfying product moment. The reveal, the pull, the pour, the before and after.
+    cta: Direct. Exactly how to order, one action.
+    pacing: Fast. Most shots 1 to 2.5 seconds.
+    max_static_seconds: 3
+
+  engagement:
+    label: Engagement
+    goal: Comments, shares and saves that put the client in front of new people, who then meet the offer.
+    use_when: The footage has a moment people will react to, argue about or send to a friend.
+    hook: A curiosity gap, a bold opinion or a relatable moment. Something the viewer answers in their head.
+    body: Build the moment. Keep the product or the place in frame so the viewer knows whose video this is.
+    attention: The twist, the answer or the reaction.
+    cta: Ask for one easy action (comment a word, send to a friend, save), and show how to order underneath.
+    pacing: Medium. Let reactions breathe.
+    max_static_seconds: 4
+
+  brand:
+    label: Brand story
+    goal: People remember who this business is and why it is different, so they choose it when they are ready to buy.
+    use_when: There is a person, a craft or a history worth following. Founder on camera, the process, the place.
+    hook: A human moment or a line from the owner that starts in the middle of the story.
+    body: The story in order. The people, the hands, the work. Real details only.
+    attention: The emotional high point or the finished result.
+    cta: Soft. Visit, follow or message, with how to order still on screen.
+    pacing: Slower. Shots can hold 2 to 4 seconds.
+    max_static_seconds: 5
+
+  news:
+    label: New / announcement
+    goal: People know what is new and act on it before it passes.
+    use_when: A launch, a new item, an opening, an event, a date, a change of hours or place.
+    hook: The news itself in the first second. What is new, shown and said.
+    body: The key facts fast. What, when, where, for whom. One fact per shot.
+    attention: The new thing at its best.
+    cta: The date, the place or the link, and how to order or book.
+    pacing: Fast and clear. Every fact readable.
+    max_static_seconds: 3

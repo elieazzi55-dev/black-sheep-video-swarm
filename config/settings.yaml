@@ -1,0 +1,50 @@
+# Black Sheep video swarm settings.
+# Change a value, save, run again. Nothing here needs a code change.
+
+# Which Claude model the agents use.
+#   claude-sonnet-5-5  good balance of quality and cost (default)
+#   claude-haiku-5-5   cheapest, fine for quick tests
+#   claude-opus-5-5    strongest judgement, costs more
+model: claude-sonnet-5-5
+
+# Give one agent a different model. Agent names: offer, footage, strategy,
+# script, retention, review, performance.
+models: {}
+#  review: claude-opus-5-5
+
+# Room for each answer. Raise it only if a run stops with "answer was cut off".
+max_tokens: 16000
+
+# How hard the model thinks: low, medium, high. Empty = the model's own default.
+effort:
+
+# How the footage agent looks at clips. More frames = better picks, more cost.
+frames:
+  long_edge: 560          # size of each still sent to Claude, in pixels
+  interval_seconds: 1.5   # one still every 1.5 seconds
+  min_per_clip: 3
+  max_per_clip: 40        # a long video is sampled more thinly, then refined
+  max_per_request: 40
+
+# Speech-to-text for captions. Needs: pip install faster-whisper
+transcription:
+  enabled: auto           # auto = on when faster-whisper is installed. true / false to force.
+  model: small            # small is fast; medium or large-v3 hears Lebanese Arabic better
+  language:               # empty = detect. "ar" or "en" to force.
+
+# Output size. 1080x1920 is right for reels, TikTok, Shorts and stories.
+canvas:
+  width: 1080
+  height: 1920
+  fps: 30
+
+# Footage shot sideways: "fill" crops it to fill the screen, "fit" leaves bars.
+landscape: fill
+
+review:
+  max_fix_rounds: 1       # how many times a failed edit is sent back to the script agent
+  min_hook_score: 6       # hooks scoring below this are sent back
+
+# Where CapCut keeps its projects. Empty = find it automatically on Windows:
+#   %LOCALAPPDATA%\CapCut\User Data\Projects\com.lveditor.draft
+capcut_drafts_dir:
